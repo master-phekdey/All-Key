@@ -1,0 +1,110 @@
+{
+    "version": "1.0",
+    "http_Status": "OK",
+    "status_Code": "Success",
+    "message": "Data retrieved successfully",
+    "date_Time": "2024-09-24 14:20:11",
+    "user": "PHORN PHEKDEY",
+    "data": [
+        {
+            "id": "1",
+            "question": "Which one of the following is a set of one or more attributes taken collectively to uniquely identify a record?",
+            "answer_1": "Candidate key",
+            "answer_2": "Sub key",
+            "answer_3": "Super key",
+            "answer_4": "Foreign key",
+            "correct_answer": "c",
+            "explanation": "Super key is the superset of all the keys in a relation."
+        },
+        {
+            "id": "2",
+            "question": "Consider attributes ID, CITY and NAME. Which one of this can be considered as a super key?",
+            "answer_1": "NAME",
+            "answer_2": "ID",
+            "answer_3": "CITY",
+            "answer_4": "CITY, ID",
+            "correct_answer": "b",
+            "explanation": "Here the id is the only attribute which can be taken as a key. Other attributes are not uniquely identified."
+        },
+        {
+            "id": "3",
+            "question": "The subset of a super key is a candidate key under what condition?",
+            "answer_1": "No proper subset is a super key",
+            "answer_2": "All subsets are super keys",
+            "answer_3": "Subset is a super key",
+            "answer_4": "Each subset is a super key",
+            "correct_answer": "a",
+            "explanation": "The subset of a set cannot be the same set. Candidate key is a set from a super key which cannot be the whole of the super set."
+        },
+        {
+            "id": "4",
+            "question": "A _____ is a property of the entire relation, rather than of the individual tuples in which each tuple is unique.",
+            "answer_1": "Rows",
+            "answer_2": "Key",
+            "answer_3": "Attribute",
+            "answer_4": "Fields",
+            "correct_answer": "b",
+            "explanation": "Key is the constraint which specifies uniqueness."
+        },
+        {
+            "id": "5",
+            "question": "Which one of the following attribute can be taken as a primary key?",
+            "answer_1": "Name",
+            "answer_2": "Street",
+            "answer_3": "Id",
+            "answer_4": "Department",
+            "correct_answer": "c",
+            "explanation": "The attributes name, street and department can repeat for some tuples. But the id attribute has to be unique. So it forms a primary key."
+        },
+        {
+            "id": "6",
+            "question": "Which one of the following cannot be taken as a primary key?",
+            "answer_1": "Id",
+            "answer_2": "Register number",
+            "answer_3": "Dept_id",
+            "answer_4": "Street",
+            "correct_answer": "d",
+            "explanation": "Street is the only attribute which can occur more than once."
+        },
+        {
+            "id": "7",
+            "question": "An attribute in a relation is a foreign key if the _______ key from one relation is used as an attribute in that relation.",
+            "answer_1": "Candidate",
+            "answer_2": "Primary",
+            "answer_3": "Super",
+            "answer_4": "Sub",
+            "correct_answer": "b",
+            "explanation": "The primary key has to be referred in the other relation to form a foreign key in that relation."
+        },
+        {
+            "id": "8",
+            "question": "The relation with the attribute which is the primary key is referenced in another relation. The relation which has the attribute as a primary key is called ______________",
+            "answer_1": "Referential relation",
+            "answer_2": "Referencing relation",
+            "answer_3": "Referenced relation",
+            "answer_4": "Referred relation",
+            "correct_answer": "",
+            "explanation": ""
+        },
+        {
+            "id": "9",
+            "question": "The ______ is the one in which the primary key of one relation is used as a normal attribute in another relation.",
+            "answer_1": "Referential relation",
+            "answer_2": "Referencing relation",
+            "answer_3": "Referenced relation",
+            "answer_4": "Referred relation",
+            "correct_answer": "c",
+            "explanation": "None."
+        },
+        {
+            "id": "10",
+            "question": "A _________ integrity constraint requires that the values appearing in specified attributes of any tuple in the referencing relation also appear in specified attributes of at least one tuple in the referenced relation.",
+            "answer_1": "Referential",
+            "answer_2": "Referencing",
+            "answer_3": "Specific",
+            "answer_4": "Primary",
+            "correct_answer": "a",
+            "explanation": "A relation, say r1, may include among its attributes the primary key of another relation, say r2. This attribute is called a foreign key from r1, referencing r2. The relation r1 is also called the referencing relation of the foreign key dependency, and r2 is called the referenced relation of the foreign key."
+        }
+    ]
+}
